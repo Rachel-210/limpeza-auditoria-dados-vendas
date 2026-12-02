@@ -23,7 +23,7 @@ Questionário aplicado com a proprietária: <https://canva.link/kt0bqxdo07occjn>
 ```
 ├── notebooks/   notebook de tratamento (Colab)
 ├── data/    planilha bruta (Empresa_efata.xlsx: dados_caixa e gabarito_erros)
-├── docs/        documentação final
+├── docs/        documentação final e powerBI
 └── README.md
 ```
 
