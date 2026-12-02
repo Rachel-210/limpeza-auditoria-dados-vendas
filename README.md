@@ -23,7 +23,7 @@ Questionário aplicado com a proprietária: <https://canva.link/kt0bqxdo07occjn>
 ```
 ├── notebooks/   notebook de tratamento (Colab)
 ├── data/    planilha bruta (Empresa_efata.xlsx: dados_caixa e gabarito_erros)
-├── docs/        documentação final e powerBI
+├── docs/        powerBI
 └── README.md
 ```
 
@@ -33,6 +33,8 @@ Questionário aplicado com a proprietária: <https://canva.link/kt0bqxdo07occjn>
 2. Envie `data/Empresa_efata.xlsx` para a **raiz do seu Google Drive** (Meu Drive). O notebook lê o arquivo em `/content/drive/MyDrive/Empresa_efata.xlsx`.
 3. Execute tudo (**Ctrl+F9**) e autorize o acesso ao Drive quando solicitado.
 4. Na última célula, o arquivo `dados_caixa_tratados.xlsx` é baixado automaticamente.
+
+> Para vizualizar o PowerBI funcionalmente, basta baixar o arquivo `docs/Relatório - Efata.pbix` e abri-lo direto no PowerBI
 
 ## Sobre a planilha tratada
 
